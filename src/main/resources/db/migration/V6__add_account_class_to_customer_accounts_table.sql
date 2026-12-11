@@ -1,0 +1,1 @@
+ALTER TABLE customer_accounts ADD account_class VARCHAR(25);

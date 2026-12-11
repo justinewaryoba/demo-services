@@ -1,0 +1,1 @@
+ALTER TABLE customers ADD updated_by VARCHAR(255); -- NOSONAR: PostgreSQL target; Oracle VARCHAR2 rule not applicable

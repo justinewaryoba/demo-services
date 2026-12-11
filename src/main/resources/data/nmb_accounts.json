@@ -1,0 +1,50 @@
+[
+  {
+    "accountNumber": "211010016",
+    "accountName": "NMB Bancassurance Fund Account",
+    "currency": "TZS",
+    "accountNature": "BOTH"
+  },
+  {
+    "accountNumber": "211010019",
+    "accountName": "NMB Bancassurance Fund Account",
+    "currency": "TZS",
+    "accountNature": "BOTH"
+  },
+  {
+    "accountNumber": "211010018",
+    "accountName": "NMB Bancassurance Fund Account",
+    "currency": "TZS",
+    "accountNature": "BOTH"
+  },
+  {
+    "accountNumber": "211010017",
+    "accountName": "NMB Bancassurance Fund Account",
+    "currency": "TZS",
+    "accountNature": "BOTH"
+  },
+  {
+    "accountNumber": "304040015",
+    "accountName": "NMB Bancassurance Fund Account",
+    "currency": "TZS",
+    "accountNature": "BOTH"
+  },
+  {
+    "accountNumber": "211010029",
+    "accountName": "NMB Bancassurance Fund Account",
+    "currency": "TZS",
+    "accountNature": "BOTH"
+  },
+  {
+    "accountNumber": "211010021",
+    "accountName": "NMB Bancassurance Fund Account",
+    "currency": "TZS",
+    "accountNature": "BOTH"
+  },
+  {
+    "accountNumber": "211010022",
+    "accountName": "NMB Bancassurance Fund Account",
+    "currency": "TZS",
+    "accountNature": "BOTH"
+  }
+]

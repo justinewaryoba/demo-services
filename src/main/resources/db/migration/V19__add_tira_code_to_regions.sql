@@ -1,0 +1,2 @@
+ALTER TABLE regions
+    ADD COLUMN IF NOT EXISTS tira_code VARCHAR(255);

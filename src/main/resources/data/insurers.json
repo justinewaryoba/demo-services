@@ -1,0 +1,209 @@
+[
+  {
+    "name": "ALLIANCE LIFE ASSURANCE LTD",
+    "registrationNumber": "1",
+    "code": "INS00001",
+    "tiraCode": "ICC110",
+    "accounts": [
+      {
+        "accountNumber": "20110057873",
+        "accountName": "ALLIANCE LIFE ASSURANCE LTD",
+        "currency": "TZS",
+        "accountNature": "BOTH"
+      },
+      {
+        "accountNumber": "20110017913",
+        "accountName": "ALLIANCE LIFE ASSURANCE LTD",
+        "currency": "TZS",
+        "accountNature": "BOTH"
+      }
+    ]
+  },
+  {
+    "name": "METRO TANZANIA LIFE ASSURANCE COMPANY LIMITED",
+    "registrationNumber": "2",
+    "code": "INS00002",
+    "tiraCode": "TIRA00002",
+    "accounts": [
+      {
+        "accountNumber": "20110057873",
+        "accountName": "METRO TANZANIA LIFE ASSURANCE COMPANY LIMITED",
+        "currency": "TZS",
+        "accountNature": "BOTH"
+      },
+      {
+        "accountNumber": "20110044467",
+        "accountName": "METRO TANZANIA LIFE ASSURANCE COMPANY LIMITED",
+        "currency": "TZS",
+        "accountNature": "BOTH"
+      },
+      {
+        "accountNumber": "62810024732",
+        "accountName": "METRO TANZANIA LIFE ASSURANCE COMPANY LIMITED",
+        "currency": "TZS",
+        "accountNature": "BOTH"
+      }
+    ]
+  },
+  {
+    "name": "RELIANCE INSURANCE COMPANY TANZANIA LIMITED",
+    "registrationNumber": "3",
+    "code": "INS00003",
+    "tiraCode": "ICC104",
+    "accounts": [
+      {
+        "accountNumber": "20110057873",
+        "accountName": "RELIANCE INSURANCE COMPANY TANZANIA LIMITED",
+        "currency": "TZS",
+        "accountNature": "BOTH"
+      },
+      {
+        "accountNumber": "22310045199",
+        "accountName": "RELIANCE INSURANCE COMPANY TANZANIA LIMITED",
+        "currency": "TZS",
+        "accountNature": "BOTH"
+      },
+      {
+        "accountNumber": "22310003283",
+        "accountName": "RELIANCE INSURANCE COMPANY TANZANIA LIMITED",
+        "currency": "TZS",
+        "accountNature": "BOTH"
+      }
+    ]
+  },
+  {
+    "name": "SANLAM ALLIANZ LIFE INSURANCE TANZANIA LIMITED",
+    "registrationNumber": "4",
+    "code": "INS00004",
+    "tiraCode": "ICC105",
+    "accounts": [
+      {
+        "accountNumber": "20110057873",
+        "accountName": "SANLAM ALLIANZ LIFE INSURANCE TANZANIA LIMITED",
+        "currency": "TZS",
+        "accountNature": "BOTH"
+      },
+      {
+        "accountNumber": "22306600331",
+        "accountName": "SANLAM ALLIANZ LIFE INSURANCE TANZANIA LIMITED",
+        "currency": "TZS",
+        "accountNature": "BOTH"
+      }
+    ]
+  },
+  {
+    "name": "THE JUBILEE LIFE CORPORATION OF TANZANIA LIMITED",
+    "registrationNumber": "5",
+    "code": "INS00005",
+    "tiraCode": "ICC107",
+    "accounts": [
+      {
+        "accountNumber": "20110057873",
+        "accountName": "THE JUBILEE LIFE CORPORATION OF TANZANIA LIMITED",
+        "currency": "TZS",
+        "accountNature": "BOTH"
+      }
+    ]
+  },
+  {
+    "name": "NATIONAL HEALTH INSURANCE FUND",
+    "registrationNumber": "91",
+    "code": "INS00091",
+    "tiraCode": "TIRA00091",
+    "accounts": []
+  },
+  {
+    "name": "NEWTAN INSURANCE LIMITED",
+    "registrationNumber": "11",
+    "code": "INS00011",
+    "tiraCode": "ICC108",
+    "accounts": [
+      {
+        "accountNumber": "20110057873",
+        "accountName": "PREMIUM DEPOSIT-NEWTAN INSURANCE LIMITED",
+        "currency": "TZS",
+        "accountNature": "BOTH"
+      },
+      {
+        "accountNumber": "22306600417",
+        "accountName": "PREMIUM DEPOSIT-NEWTAN INSURANCE LIMITED",
+        "currency": "TZS",
+        "accountNature": "BOTH"
+      }
+    ]
+  },
+  {
+    "name": "NATIONAL INSURANCE CORPORATION (T) LIMITED",
+    "registrationNumber": "12",
+    "code": "INS00012",
+    "tiraCode": "ICC102",
+    "accounts": [
+      {
+        "accountNumber": "20110057873",
+        "accountName": "PREMIUM DEPOSIT-NATIONAL INSURANCE CORPORATION (T) LIMITED",
+        "currency": "TZS",
+        "accountNature": "BOTH"
+      }
+    ]
+  },
+  {
+    "name": "BRITAM INSURANCE (TANZANIA) LIMITED",
+    "registrationNumber": "13",
+    "code": "INS00013",
+    "tiraCode": "ICC103",
+    "accounts": [
+      {
+        "accountNumber": "20110057873",
+        "accountName": "PREMIUM DEPOSIT-BRITAM INSURANCE (TANZANIA) LIMITED",
+        "currency": "TZS",
+        "accountNature": "BOTH"
+      },
+      {
+        "accountNumber": "20110024086",
+        "accountName": "PREMIUM DEPOSIT-BRITAM INSURANCE (TANZANIA) LIMITED",
+        "currency": "TZS",
+        "accountNature": "BOTH"
+      }
+    ]
+  },
+  {
+    "name": "ZANZIBAR INSURANCE CORPORATION",
+    "registrationNumber": "14",
+    "code": "INS00014",
+    "tiraCode": "ICC109",
+    "accounts": [
+      {
+        "accountNumber": "20110057873",
+        "accountName": "PREMIUM DEPOSIT-ZANZIBAR INSURANCE CORPORATION",
+        "currency": "TZS",
+        "accountNature": "BOTH"
+      },
+      {
+        "accountNumber": "61006600288",
+        "accountName": "PREMIUM DEPOSIT-ZANZIBAR INSURANCE CORPORATION",
+        "currency": "TZS",
+        "accountNature": "BOTH"
+      }
+    ]
+  },
+  {
+    "name": "STRATEGIS INSURANCE (T) LIMITED",
+    "registrationNumber": "15",
+    "code": "INS00015",
+    "tiraCode": "ICC111",
+    "accounts": [
+      {
+        "accountNumber": "20110057873",
+        "accountName": "PREMIUM DEPOSIT-STRATEGIS INSURANCE (T) LIMITED",
+        "currency": "TZS",
+        "accountNature": "BOTH"
+      },
+      {
+        "accountNumber": "20110078200",
+        "accountName": "PREMIUM DEPOSIT-STRATEGIS INSURANCE (T) LIMITED",
+        "currency": "TZS",
+        "accountNature": "BOTH"
+      }
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+# This override switches declared app services from registry images to local development images.
+# To keep a service on the registry latest image, comment out that service block or omit this file.
+# Build first:
+#   ./mvnw clean package -DskipTests
+#
+services:
+  customers-service:
+    image: bancassurance-customers-service:development
+    build:
+      context: .
+      dockerfile: Dockerfile.dev

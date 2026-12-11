@@ -1,0 +1,27 @@
+FROM amazoncorretto:21-alpine
+ENV TZ=Africa/Dar_es_Salaam
+
+# Create a non-root user and group for security
+RUN addgroup -g 1001 -S appgroup && \
+    adduser -u 1001 -S appuser -G appgroup
+
+WORKDIR /app
+
+COPY target/*.jar app.jar
+
+# Change ownership to non-root user created
+RUN chown -R appuser:appgroup /app
+USER appuser
+
+EXPOSE 8082
+
+# JVM tuning defaults - Override at runtime
+ENV JVM_MAX_RAM_PERCENTAGE=50.0
+
+# exec replaces sh with java as PID 1 — ensures graceful shutdown on SIGTERM
+ENTRYPOINT ["sh", "-c", "exec java \
+    -XX:+UseContainerSupport \
+    -XX:MaxRAMPercentage=${JVM_MAX_RAM_PERCENTAGE} \
+    -XX:+ExitOnOutOfMemoryError \
+    -Djava.security.egd=file:/dev/./urandom \
+    -jar app.jar"]

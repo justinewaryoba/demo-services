@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: ba-customer
+  description: Banc Assurance Customer 
+  annotations:
+    bitbucket.org/repo-url: https://bitbucket.org/nmbbankplc/ba-customer
+spec:
+  type: service
+  lifecycle: production
+  owner: ba-team

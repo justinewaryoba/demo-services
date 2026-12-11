@@ -1,0 +1,2552 @@
+[
+  {
+    "branchName": "Airport",
+    "branchCode": 230,
+    "region": "Dar es Salaam",
+    "district": "Ilala",
+    "tiraSalesPointCode": "SP041",
+    "latitude": -6.8661823,
+    "longitude": 39.2002481,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Arusha Business Centre",
+    "branchCode": 428,
+    "region": "Arusha",
+    "district": "Arusha ",
+    "tiraSalesPointCode": "SP798",
+    "latitude": -3.3696827,
+    "longitude": 36.6880794,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "New Arusha Market",
+    "branchCode": 427,
+    "region": "Arusha",
+    "district": "Arusha ",
+    "tiraSalesPointCode": "SP206",
+    "latitude": -3.3729265,
+    "longitude": 36.6861596,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Babati",
+    "branchCode": 407,
+    "region": "Manyara",
+    "district": "Babati TC",
+    "tiraSalesPointCode": "SP042",
+    "latitude": -4.2100638,
+    "longitude": 35.7491485,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Bagamoyo",
+    "branchCode": 210,
+    "region": "Pwani",
+    "district": "Bagamoyo",
+    "tiraSalesPointCode": "SP043",
+    "latitude": -6.4422075,
+    "longitude": 38.9062189,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Bahi",
+    "branchCode": 527,
+    "region": "Dodoma",
+    "district": "Bahi",
+    "tiraSalesPointCode": "SP037",
+    "latitude": -5.952228,
+    "longitude": 35.313307,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Bank House",
+    "branchCode": 201,
+    "region": "Dar es Salaam",
+    "district": "Ilala",
+    "tiraSalesPointCode": "SP045",
+    "latitude": -6.8278389,
+    "longitude": 39.2615696,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Bariadi",
+    "branchCode": 305,
+    "region": "Simiyu",
+    "district": "Bariadi",
+    "tiraSalesPointCode": "SP046",
+    "latitude": -2.8004012,
+    "longitude": 33.9870336,
+    "zoneCode": 900
+  },
+  {
+    "branchName": "Biharamulo",
+    "branchCode": 317,
+    "region": "Kagera",
+    "district": "Biharamulo",
+    "tiraSalesPointCode": "SP047",
+    "latitude": -2.6340289,
+    "longitude": 31.31104,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Buchosa",
+    "branchCode": 361,
+    "region": "Mwanza ",
+    "district": "Buchosa",
+    "tiraSalesPointCode": null,
+    "latitude": -2.5571672,
+    "longitude": 32.2877357,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Buhigwe",
+    "branchCode": 533,
+    "region": "Kigoma",
+    "district": "Buhigwe",
+    "tiraSalesPointCode": "SP918",
+    "latitude": -4.4506242,
+    "longitude": 29.922453,
+    "zoneCode": 900
+  },
+  {
+    "branchName": "Buhongwa",
+    "branchCode": 340,
+    "region": "Mwanza",
+    "district": "Nyamagana",
+    "tiraSalesPointCode": "SP521",
+    "latitude": -2.6256146,
+    "longitude": 32.9356615,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Bukombe",
+    "branchCode": 325,
+    "region": "Geita",
+    "district": "Bukombe",
+    "tiraSalesPointCode": "SP048",
+    "latitude": -3.5189634,
+    "longitude": 32.0490869,
+    "zoneCode": 900
+  },
+  {
+    "branchName": "Bumbuli",
+    "branchCode": 434,
+    "region": "Tanga",
+    "district": "Lushoto",
+    "tiraSalesPointCode": "SP049",
+    "latitude": -4.8186425,
+    "longitude": 38.4765308,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Bunda",
+    "branchCode": 301,
+    "region": "Mara",
+    "district": "Bunda",
+    "tiraSalesPointCode": "SP050",
+    "latitude": -2.0301557,
+    "longitude": 33.875917,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Bunge",
+    "branchCode": 531,
+    "region": "Dodoma",
+    "district": "Dodoma",
+    "tiraSalesPointCode": "SP051",
+    "latitude": -6.1787281,
+    "longitude": 35.7571352,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Bunju",
+    "branchCode": 256,
+    "region": "Dar es Salaam",
+    "district": "Kinondoni",
+    "tiraSalesPointCode": "SP735",
+    "latitude": -6.6101433,
+    "longitude": 39.1098792,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Busega",
+    "branchCode": 358,
+    "region": "Simiyu",
+    "district": "Busega",
+    "tiraSalesPointCode": "SP052",
+    "latitude": -2.403186,
+    "longitude": 33.734537,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Busokelo",
+    "branchCode": 637,
+    "region": "Mbeya",
+    "district": "Busokelo",
+    "tiraSalesPointCode": "SP053",
+    "latitude": -9.4145053,
+    "longitude": 33.8284428,
+    "zoneCode": 600
+  },
+  {
+    "branchName": "Butiama",
+    "branchCode": 332,
+    "region": "Mara",
+    "district": "Butiama",
+    "tiraSalesPointCode": "SP054",
+    "latitude": -1.7427692,
+    "longitude": 33.9582302,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Buzuruga",
+    "branchCode": 329,
+    "region": "Mwanza",
+    "district": "Mwanza Nyamagana",
+    "tiraSalesPointCode": "SP055",
+    "latitude": -2.535997,
+    "longitude": 32.9409422,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Chakechake",
+    "branchCode": 202,
+    "region": "Kusini Pemba",
+    "district": "Chakechake",
+    "tiraSalesPointCode": "SP056",
+    "latitude": -5.2468418,
+    "longitude": 39.7656201,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Chalinze",
+    "branchCode": 211,
+    "region": "Pwani",
+    "district": "Bagamoyo",
+    "tiraSalesPointCode": "SP057",
+    "latitude": -6.3099187,
+    "longitude": 38.3261976,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Chamwino",
+    "branchCode": 528,
+    "region": "Dodoma",
+    "district": "Chamwino",
+    "tiraSalesPointCode": "SP058",
+    "latitude": -6.0985457,
+    "longitude": 36.0379671,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Chanika",
+    "branchCode": 257,
+    "region": "Dar es Salaam",
+    "district": "Ilala",
+    "tiraSalesPointCode": null,
+    "latitude": -6.9829107,
+    "longitude": 39.0909142,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Chato",
+    "branchCode": 327,
+    "region": "Geita",
+    "district": "Chato",
+    "tiraSalesPointCode": "SP059",
+    "latitude": -2.6443622,
+    "longitude": 31.7505197,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Chunya",
+    "branchCode": 607,
+    "region": "Mbeya",
+    "district": "Chunya  ",
+    "tiraSalesPointCode": "SP919",
+    "latitude": -8.5270711,
+    "longitude": 33.4237397,
+    "zoneCode": 600
+  },
+  {
+    "branchName": "Clock Tower",
+    "branchCode": 408,
+    "region": "Arusha",
+    "district": "Arusha ",
+    "tiraSalesPointCode": "SP061",
+    "latitude": -3.3723697,
+    "longitude": 36.6944722,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Congo Street",
+    "branchCode": 233,
+    "region": "Dar es Salaam",
+    "district": "Ilala",
+    "tiraSalesPointCode": "SP062",
+    "latitude": -6.8162975,
+    "longitude": 39.2723537,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Dodoma",
+    "branchCode": 505,
+    "region": "Dodoma",
+    "district": "Dodoma",
+    "tiraSalesPointCode": "SP063",
+    "latitude": -6.1791181,
+    "longitude": 35.7468174,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Dumila",
+    "branchCode": 227,
+    "region": "Morogoro",
+    "district": "Kilosa",
+    "tiraSalesPointCode": null,
+    "latitude": -6.3832883,
+    "longitude": 37.3368332,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Gairo",
+    "branchCode": 240,
+    "region": "Morogoro",
+    "district": "Gairo",
+    "tiraSalesPointCode": "SP064",
+    "latitude": -6.1402715,
+    "longitude": 36.86907,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Geita",
+    "branchCode": 310,
+    "region": "Geita",
+    "district": "Geita  ",
+    "tiraSalesPointCode": "SP065",
+    "latitude": -2.8707573,
+    "longitude": 32.2340831,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Gongo la Mboto",
+    "branchCode": 243,
+    "region": "Dar es Salaam",
+    "district": "Ilala",
+    "tiraSalesPointCode": "SP066",
+    "latitude": -6.8820343,
+    "longitude": 39.1568453,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Hai",
+    "branchCode": 401,
+    "region": "Kilimanjaro",
+    "district": "Hai",
+    "tiraSalesPointCode": "SP067",
+    "latitude": -3.3655052,
+    "longitude": 37.1392542,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Handeni",
+    "branchCode": 414,
+    "region": "Tanga",
+    "district": "Handeni ",
+    "tiraSalesPointCode": "SP068",
+    "latitude": -5.7795323,
+    "longitude": 38.289075,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Haydom",
+    "branchCode": 440,
+    "region": "Manyara",
+    "district": "Mbulu",
+    "tiraSalesPointCode": "SP069",
+    "latitude": -4.1879932,
+    "longitude": 35.0188502,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Hedaru",
+    "branchCode": 433,
+    "region": "Kilimanjaro",
+    "district": "Same",
+    "tiraSalesPointCode": "SP070",
+    "latitude": -4.5015329,
+    "longitude": 37.9144474,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Himo",
+    "branchCode": 429,
+    "region": "Kilimanjaro",
+    "district": "Moshi DC",
+    "tiraSalesPointCode": "SP071",
+    "latitude": -3.3881209,
+    "longitude": 37.5467977,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Holili",
+    "branchCode": 441,
+    "region": "Kilimanjaro",
+    "district": "Rombo",
+    "tiraSalesPointCode": "SP072",
+    "latitude": -3.3777136,
+    "longitude": 37.6351976,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Ifakara",
+    "branchCode": 216,
+    "region": "Morogoro",
+    "district": "Kilombero",
+    "tiraSalesPointCode": "SP073",
+    "latitude": -8.1321004,
+    "longitude": 36.6848455,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Igoma",
+    "branchCode": 335,
+    "region": "Mwanza",
+    "district": "Nyamagana",
+    "tiraSalesPointCode": "SP074",
+    "latitude": -2.554732,
+    "longitude": 32.9875952,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Igunga",
+    "branchCode": 509,
+    "region": "Tabora",
+    "district": "Igunga",
+    "tiraSalesPointCode": "SP075",
+    "latitude": -4.2854224,
+    "longitude": 33.8771249,
+    "zoneCode": 900
+  },
+  {
+    "branchName": "Ikungi",
+    "branchCode": 525,
+    "region": "Singida",
+    "district": "Ikungi",
+    "tiraSalesPointCode": "SP076",
+    "latitude": -5.134581,
+    "longitude": 34.771308,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Ilala",
+    "branchCode": 203,
+    "region": "Dar es Salaam",
+    "district": "Ilala",
+    "tiraSalesPointCode": "SP077",
+    "latitude": -6.8150604,
+    "longitude": 39.280946,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Ileje",
+    "branchCode": 608,
+    "region": "Songwe",
+    "district": "Ileje",
+    "tiraSalesPointCode": "SP078",
+    "latitude": -9.4115204,
+    "longitude": 33.1854892,
+    "zoneCode": 600
+  },
+  {
+    "branchName": "Ilemela",
+    "branchCode": 338,
+    "region": "Mwanza",
+    "district": "Ilemela",
+    "tiraSalesPointCode": "SP079",
+    "latitude": -2.4761843,
+    "longitude": 32.9419575,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Ilula",
+    "branchCode": 628,
+    "region": "Iringa",
+    "district": "Kilolo  ",
+    "tiraSalesPointCode": "SP080",
+    "latitude": -7.6773807,
+    "longitude": 36.0388429,
+    "zoneCode": 600
+  },
+  {
+    "branchName": "Itigi",
+    "branchCode": 519,
+    "region": "Singida",
+    "district": "Manyoni",
+    "tiraSalesPointCode": "SP081",
+    "latitude": -5.685971,
+    "longitude": 34.5057382,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Itilima",
+    "branchCode": 349,
+    "region": "Simiyu",
+    "district": "Itilima",
+    "tiraSalesPointCode": "SP082",
+    "latitude": -2.9600704,
+    "longitude": 34.1412179,
+    "zoneCode": 900
+  },
+  {
+    "branchName": "Kabanga",
+    "branchCode": 350,
+    "region": "Kagera",
+    "district": "Ngara",
+    "tiraSalesPointCode": "SP083",
+    "latitude": -2.657233,
+    "longitude": 30.4614827,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Kahama",
+    "branchCode": 306,
+    "region": "Shinyanga",
+    "district": "Kahama",
+    "tiraSalesPointCode": "SP084",
+    "latitude": -3.8358913,
+    "longitude": 32.6298069,
+    "zoneCode": 900
+  },
+  {
+    "branchName": "Kahama Business Centre",
+    "branchCode": 336,
+    "region": "Shinyanga",
+    "district": "Kahama",
+    "tiraSalesPointCode": "SP085",
+    "latitude": -3.8289877,
+    "longitude": 32.6011558,
+    "zoneCode": 900
+  },
+  {
+    "branchName": "Kaitaba",
+    "branchCode": 318,
+    "region": "Kagera",
+    "district": "Bukoba",
+    "tiraSalesPointCode": "SP086",
+    "latitude": -1.3345347,
+    "longitude": 31.8172411,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Kakonko",
+    "branchCode": 521,
+    "region": "Kigoma",
+    "district": "Kakonko",
+    "tiraSalesPointCode": "SP087",
+    "latitude": -3.2821339,
+    "longitude": 30.9659582,
+    "zoneCode": 900
+  },
+  {
+    "branchName": "Kalambo",
+    "branchCode": 638,
+    "region": "Rukwa",
+    "district": "Kalambo",
+    "tiraSalesPointCode": "SP088",
+    "latitude": -8.5961656,
+    "longitude": 31.239648,
+    "zoneCode": 600
+  },
+  {
+    "branchName": "Kaliua",
+    "branchCode": 901,
+    "region": "Tabora",
+    "district": "Kaliua",
+    "tiraSalesPointCode": "SP089",
+    "latitude": -5.059465,
+    "longitude": 31.792861,
+    "zoneCode": 900
+  },
+  {
+    "branchName": "Kambarage",
+    "branchCode": 530,
+    "region": "Dodoma",
+    "district": "Dodoma",
+    "tiraSalesPointCode": "SP090",
+    "latitude": -6.1871519,
+    "longitude": 35.7548905,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Karatu",
+    "branchCode": 409,
+    "region": "Arusha",
+    "district": "Karatu",
+    "tiraSalesPointCode": "SP091",
+    "latitude": -3.3386568,
+    "longitude": 35.6733489,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Kariakoo",
+    "branchCode": 204,
+    "region": "Dar es Salaam",
+    "district": "Ilala",
+    "tiraSalesPointCode": "SP092",
+    "latitude": -6.8203761,
+    "longitude": 39.2749474,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Kariakoo Business Centre",
+    "branchCode": 252,
+    "region": "Dar es Salaam",
+    "district": "Ilala",
+    "tiraSalesPointCode": "SP093",
+    "latitude": -6.8294091,
+    "longitude": 39.2628893,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Kasulu",
+    "branchCode": 514,
+    "region": "Kigoma",
+    "district": "Kasulu TC",
+    "tiraSalesPointCode": "SP094",
+    "latitude": -4.5773996,
+    "longitude": 30.099234,
+    "zoneCode": 900
+  },
+  {
+    "branchName": "Kasumulu",
+    "branchCode": 633,
+    "region": "Mbeya",
+    "district": "Kyela",
+    "tiraSalesPointCode": "SP095",
+    "latitude": -9.5726966,
+    "longitude": 33.7724201,
+    "zoneCode": 600
+  },
+  {
+    "branchName": "Katesh",
+    "branchCode": 410,
+    "region": "Manyara",
+    "district": "Hanang",
+    "tiraSalesPointCode": "SP096",
+    "latitude": -4.5226895,
+    "longitude": 35.3885779,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Katoro",
+    "branchCode": 331,
+    "region": "Geita",
+    "district": "Geita  ",
+    "tiraSalesPointCode": "SP097",
+    "latitude": -3.0048496,
+    "longitude": 31.927419,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Kayanga",
+    "branchCode": 319,
+    "region": "Kagera",
+    "district": "Karagwe",
+    "tiraSalesPointCode": "SP098",
+    "latitude": -1.5302676,
+    "longitude": 31.1511361,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Kenyatta Road",
+    "branchCode": 311,
+    "region": "Mwanza",
+    "district": "Nyamagana",
+    "tiraSalesPointCode": "SP099",
+    "latitude": -2.5393655,
+    "longitude": 32.904213,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Kibada",
+    "branchCode": 255,
+    "region": "Dar es Salaam",
+    "district": "Kigamboni",
+    "tiraSalesPointCode": "SP627",
+    "latitude": -6.8931101,
+    "longitude": 39.339482,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Kibaha",
+    "branchCode": 212,
+    "region": "Pwani",
+    "district": "Kibaha",
+    "tiraSalesPointCode": "SP100",
+    "latitude": -6.7864318,
+    "longitude": 38.9920175,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Kibaigwa",
+    "branchCode": 522,
+    "region": "Dodoma",
+    "district": "Kongwa",
+    "tiraSalesPointCode": "SP101",
+    "latitude": -6.0811012,
+    "longitude": 36.6464483,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Kibaya",
+    "branchCode": 501,
+    "region": "Manyara",
+    "district": "Kiteto",
+    "tiraSalesPointCode": "SP102",
+    "latitude": -5.313419,
+    "longitude": 36.5614253,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Kibiti",
+    "branchCode": 213,
+    "region": "Pwani",
+    "district": "Rufiji",
+    "tiraSalesPointCode": "SP103",
+    "latitude": -7.6971823,
+    "longitude": 38.960275,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Kibondo",
+    "branchCode": 515,
+    "region": "Kigoma",
+    "district": "Kibondo",
+    "tiraSalesPointCode": "SP104",
+    "latitude": -3.5863517,
+    "longitude": 30.7198006,
+    "zoneCode": 900
+  },
+  {
+    "branchName": "Kigamboni",
+    "branchCode": 245,
+    "region": "Dar es Salaam",
+    "district": "Kigamboni",
+    "tiraSalesPointCode": "SP105",
+    "latitude": -6.8254855,
+    "longitude": 39.3094074,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Kigoma",
+    "branchCode": 516,
+    "region": "Kigoma",
+    "district": "Kigoma-Ujiji MC",
+    "tiraSalesPointCode": "SP106",
+    "latitude": -4.877862,
+    "longitude": 29.6296319,
+    "zoneCode": 900
+  },
+  {
+    "branchName": "Kilindi",
+    "branchCode": 426,
+    "region": "Tanga",
+    "district": "Kilindi",
+    "tiraSalesPointCode": "SP107",
+    "latitude": -5.6365887,
+    "longitude": 37.6027358,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Kilolo",
+    "branchCode": 623,
+    "region": "Iringa",
+    "district": "Kilolo  ",
+    "tiraSalesPointCode": "SP108",
+    "latitude": -8.0045421,
+    "longitude": 35.8439233,
+    "zoneCode": 600
+  },
+  {
+    "branchName": "Kilombero",
+    "branchCode": 217,
+    "region": "Morogoro",
+    "district": "Kilosa",
+    "tiraSalesPointCode": "SP109",
+    "latitude": -7.661915,
+    "longitude": 36.992743,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Kilosa",
+    "branchCode": 218,
+    "region": "Morogoro",
+    "district": "Kilosa",
+    "tiraSalesPointCode": "SP110",
+    "latitude": -6.8363175,
+    "longitude": 36.985732,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Kilwa",
+    "branchCode": 701,
+    "region": "Lindi",
+    "district": "Kilwa",
+    "tiraSalesPointCode": "SP111",
+    "latitude": -8.9326308,
+    "longitude": 39.5143664,
+    "zoneCode": 700
+  },
+  {
+    "branchName": "Kinyerezi",
+    "branchCode": 258,
+    "region": "Dar es Salaam",
+    "district": "Ilala",
+    "tiraSalesPointCode": "SP001",
+    "latitude": -6.8421442,
+    "longitude": 39.146765,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Kiomboi",
+    "branchCode": 506,
+    "region": "Singida",
+    "district": "Iramba",
+    "tiraSalesPointCode": "SP112",
+    "latitude": -4.2810999,
+    "longitude": 34.4089326,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Kisarawe",
+    "branchCode": 214,
+    "region": "Pwani",
+    "district": "kisarawe",
+    "tiraSalesPointCode": "SP113",
+    "latitude": -6.907989,
+    "longitude": 39.0716653,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Kishapu",
+    "branchCode": 903,
+    "region": "Shinyanga",
+    "district": "Kishapu",
+    "tiraSalesPointCode": "SP114",
+    "latitude": -3.6124987,
+    "longitude": 33.8683579,
+    "zoneCode": 900
+  },
+  {
+    "branchName": "Kondoa",
+    "branchCode": 502,
+    "region": "Dodoma",
+    "district": "Kondoa",
+    "tiraSalesPointCode": "SP115",
+    "latitude": -4.7506747,
+    "longitude": 35.878229,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Kongwa",
+    "branchCode": 503,
+    "region": "Dodoma",
+    "district": "Kongwa",
+    "tiraSalesPointCode": "SP116",
+    "latitude": -6.1925662,
+    "longitude": 36.4072433,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Korogwe",
+    "branchCode": 415,
+    "region": "Tanga",
+    "district": "Korogwe TC",
+    "tiraSalesPointCode": "SP117",
+    "latitude": -5.1592095,
+    "longitude": 38.4522634,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Kurasini",
+    "branchCode": 236,
+    "region": "Dar es Salaam",
+    "district": "Temeke",
+    "tiraSalesPointCode": "SP118",
+    "latitude": -6.8497018,
+    "longitude": 39.2841793,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Kwa Mrombo",
+    "branchCode": 443,
+    "region": "Arusha",
+    "district": "Arusha ",
+    "tiraSalesPointCode": "SP908",
+    "latitude": -3.3696827,
+    "longitude": 36.6880794,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Kyela",
+    "branchCode": 609,
+    "region": "Mbeya",
+    "district": "Kyela",
+    "tiraSalesPointCode": "SP119",
+    "latitude": -9.5929651,
+    "longitude": 33.8728889,
+    "zoneCode": 600
+  },
+  {
+    "branchName": "Kyerwa",
+    "branchCode": 359,
+    "region": "Kagera",
+    "district": "Kyerwa",
+    "tiraSalesPointCode": "SP120",
+    "latitude": -1.3706657,
+    "longitude": 30.7933928,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Laela",
+    "branchCode": 630,
+    "region": "Rukwa",
+    "district": "Sumbawanga",
+    "tiraSalesPointCode": "SP121",
+    "latitude": -8.5724624,
+    "longitude": 32.046977,
+    "zoneCode": 600
+  },
+  {
+    "branchName": "Lindi",
+    "branchCode": 702,
+    "region": "Lindi",
+    "district": "Lindi ",
+    "tiraSalesPointCode": "SP122",
+    "latitude": -9.9989181,
+    "longitude": 39.7137313,
+    "zoneCode": 700
+  },
+  {
+    "branchName": "Litembo",
+    "branchCode": 616,
+    "region": "Ruvuma",
+    "district": "Mbinga",
+    "tiraSalesPointCode": "SP123",
+    "latitude": -10.9804691,
+    "longitude": 34.8178327,
+    "zoneCode": 700
+  },
+  {
+    "branchName": "Liwale",
+    "branchCode": 703,
+    "region": "Lindi",
+    "district": "Liwale",
+    "tiraSalesPointCode": "SP124",
+    "latitude": -9.8021605,
+    "longitude": 37.9157087,
+    "zoneCode": 700
+  },
+  {
+    "branchName": "Loliondo",
+    "branchCode": 411,
+    "region": "Arusha",
+    "district": "Ngorongoro",
+    "tiraSalesPointCode": "SP125",
+    "latitude": -2.0554127,
+    "longitude": 35.6219564,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Ludewa",
+    "branchCode": 601,
+    "region": "Njombe",
+    "district": "Ludewa  ",
+    "tiraSalesPointCode": "SP126",
+    "latitude": -10.1066532,
+    "longitude": 34.6923137,
+    "zoneCode": 600
+  },
+  {
+    "branchName": "Lushoto",
+    "branchCode": 416,
+    "region": "Tanga",
+    "district": "Lushoto",
+    "tiraSalesPointCode": "SP127",
+    "latitude": -4.795146,
+    "longitude": 38.290511,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Madaba",
+    "branchCode": 634,
+    "region": "Ruvuma",
+    "district": "Songea DC",
+    "tiraSalesPointCode": "SP128",
+    "latitude": -9.8652191,
+    "longitude": 35.4321634,
+    "zoneCode": 700
+  },
+  {
+    "branchName": "Madaraka",
+    "branchCode": 417,
+    "region": "Tanga",
+    "district": "Tanga",
+    "tiraSalesPointCode": "SP129",
+    "latitude": -5.0721976,
+    "longitude": 39.0993457,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Mafia",
+    "branchCode": 215,
+    "region": "Pwani",
+    "district": "Mafia",
+    "tiraSalesPointCode": "SP130",
+    "latitude": -7.8166985,
+    "longitude": 39.8080259,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Mafinga",
+    "branchCode": 602,
+    "region": "Iringa",
+    "district": "Mafinga TC",
+    "tiraSalesPointCode": "SP131",
+    "latitude": -8.3015336,
+    "longitude": 35.2989116,
+    "zoneCode": 600
+  },
+  {
+    "branchName": "Maganzo",
+    "branchCode": 324,
+    "region": "Shinyanga",
+    "district": "Kishapu",
+    "tiraSalesPointCode": "SP132",
+    "latitude": -3.5506632,
+    "longitude": 33.559104,
+    "zoneCode": 900
+  },
+  {
+    "branchName": "Magomeni",
+    "branchCode": 205,
+    "region": "Dar es Salaam",
+    "district": "Kinondoni",
+    "tiraSalesPointCode": "SP133",
+    "latitude": -6.803578,
+    "longitude": 39.26046,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Magu",
+    "branchCode": 312,
+    "region": "Mwanza",
+    "district": "Magu",
+    "tiraSalesPointCode": "SP134",
+    "latitude": -2.5899613,
+    "longitude": 33.4445308,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Mahenge",
+    "branchCode": 219,
+    "region": "Morogoro",
+    "district": "Ulanga",
+    "tiraSalesPointCode": "SP135",
+    "latitude": -8.6837495,
+    "longitude": 36.718668,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Majimoto",
+    "branchCode": 639,
+    "region": "Katavi",
+    "district": "Mpimbwe ",
+    "tiraSalesPointCode": "SP818",
+    "latitude": -7.2523572,
+    "longitude": 31.3962489,
+    "zoneCode": 900
+  },
+  {
+    "branchName": "Makambako",
+    "branchCode": 603,
+    "region": "Njombe",
+    "district": "Makambako  ",
+    "tiraSalesPointCode": "SP136",
+    "latitude": -8.840836,
+    "longitude": 34.8238809,
+    "zoneCode": 600
+  },
+  {
+    "branchName": "Makete",
+    "branchCode": 604,
+    "region": "Njombe",
+    "district": "Makete  ",
+    "tiraSalesPointCode": "SP137",
+    "latitude": -9.261497,
+    "longitude": 34.0971178,
+    "zoneCode": 600
+  },
+  {
+    "branchName": "Makole Business Centre",
+    "branchCode": 529,
+    "region": "Dodoma",
+    "district": "Dodoma",
+    "tiraSalesPointCode": "SP138",
+    "latitude": -6.1791181,
+    "longitude": 35.7468174,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Makongorosi",
+    "branchCode": 640,
+    "region": "Mbeya",
+    "district": "Chunya",
+    "tiraSalesPointCode": "SP919",
+    "latitude": -7.8066197,
+    "longitude": 33.4070139,
+    "zoneCode": 600
+  },
+  {
+    "branchName": "Malinyi",
+    "branchCode": 250,
+    "region": "Morogoro",
+    "district": "Malinyi",
+    "tiraSalesPointCode": "SP139",
+    "latitude": -8.943947,
+    "longitude": 36.1368593,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Mandela Road",
+    "branchCode": 238,
+    "region": "Dar es Salaam",
+    "district": "Ilala",
+    "tiraSalesPointCode": "SP140",
+    "latitude": -6.8400317,
+    "longitude": 39.2440044,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Manonga",
+    "branchCode": 307,
+    "region": "Shinyanga",
+    "district": "Shinyanga",
+    "tiraSalesPointCode": "SP141",
+    "latitude": -3.914028,
+    "longitude": 33.6536151,
+    "zoneCode": 900
+  },
+  {
+    "branchName": "Manyoni",
+    "branchCode": 507,
+    "region": "Singida",
+    "district": "Manyoni",
+    "tiraSalesPointCode": "SP142",
+    "latitude": -5.7467028,
+    "longitude": 34.8382186,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Masasi",
+    "branchCode": 705,
+    "region": "Mtwara",
+    "district": "Masasi TC",
+    "tiraSalesPointCode": "SP143",
+    "latitude": -10.5784319,
+    "longitude": 38.7637593,
+    "zoneCode": 700
+  },
+  {
+    "branchName": "Maswa",
+    "branchCode": 308,
+    "region": "Simiyu",
+    "district": "Maswa",
+    "tiraSalesPointCode": "SP144",
+    "latitude": -3.1720839,
+    "longitude": 33.7829687,
+    "zoneCode": 900
+  },
+  {
+    "branchName": "Mawenzi",
+    "branchCode": 422,
+    "region": "Kilimanjaro",
+    "district": "Moshi MC",
+    "tiraSalesPointCode": "SP145",
+    "latitude": -3.0933462,
+    "longitude": 37.456359,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Mazengo",
+    "branchCode": 517,
+    "region": "Dodoma",
+    "district": "Dodoma",
+    "tiraSalesPointCode": "SP146",
+    "latitude": -6.1926623,
+    "longitude": 35.7357406,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Mbagala",
+    "branchCode": 224,
+    "region": "Dar es Salaam",
+    "district": "Temeke",
+    "tiraSalesPointCode": "SP147",
+    "latitude": -6.9017499,
+    "longitude": 39.263656,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Mbalizi Road",
+    "branchCode": 610,
+    "region": "Mbeya",
+    "district": "Mbeya City Council",
+    "tiraSalesPointCode": "SP148",
+    "latitude": -8.9007269,
+    "longitude": 33.4421142,
+    "zoneCode": 600
+  },
+  {
+    "branchName": "Mbarali",
+    "branchCode": 611,
+    "region": "Mbeya",
+    "district": "Mbarali",
+    "tiraSalesPointCode": "SP149",
+    "latitude": -8.671379,
+    "longitude": 34.3143928,
+    "zoneCode": 600
+  },
+  {
+    "branchName": "Mbezi",
+    "branchCode": 231,
+    "region": "Dar es Salaam",
+    "district": "Kinondoni",
+    "tiraSalesPointCode": "SP150",
+    "latitude": -6.7261946,
+    "longitude": 39.2174849,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Mbezi Luis",
+    "branchCode": 251,
+    "region": "Dar es Salaam",
+    "district": "Ubungo",
+    "tiraSalesPointCode": "SP151",
+    "latitude": -6.7894041,
+    "longitude": 39.1107888,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Mbinga",
+    "branchCode": 617,
+    "region": "Ruvuma",
+    "district": "Mbinga",
+    "tiraSalesPointCode": "SP152",
+    "latitude": -10.9506195,
+    "longitude": 35.0006897,
+    "zoneCode": 700
+  },
+  {
+    "branchName": "Mbogwe",
+    "branchCode": 357,
+    "region": "Geita",
+    "district": "Mbogwe",
+    "tiraSalesPointCode": "SP153",
+    "latitude": -3.2475473,
+    "longitude": 31.9807365,
+    "zoneCode": 900
+  },
+  {
+    "branchName": "Mbozi",
+    "branchCode": 612,
+    "region": "Songwe",
+    "district": "Mbozi",
+    "tiraSalesPointCode": "SP154",
+    "latitude": -8.9847817,
+    "longitude": 32.9321464,
+    "zoneCode": 600
+  },
+  {
+    "branchName": "Mbulu",
+    "branchCode": 412,
+    "region": "Manyara",
+    "district": "Mbulu",
+    "tiraSalesPointCode": "SP155",
+    "latitude": -3.856242,
+    "longitude": 35.5436105,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Mbuyuni",
+    "branchCode": 435,
+    "region": "Kilimanjaro",
+    "district": "Moshi MC",
+    "tiraSalesPointCode": "SP156",
+    "latitude": -4.0622136,
+    "longitude": 37.7337443,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Mihayo",
+    "branchCode": 510,
+    "region": "Tabora",
+    "district": "Tabora",
+    "tiraSalesPointCode": "SP157",
+    "latitude": -5.0206594,
+    "longitude": 32.8077483,
+    "zoneCode": 900
+  },
+  {
+    "branchName": "Mirerani",
+    "branchCode": 430,
+    "region": "Manyara",
+    "district": "Simanjiro",
+    "tiraSalesPointCode": "SP158",
+    "latitude": -3.5589907,
+    "longitude": 36.9835742,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Misenyi",
+    "branchCode": 326,
+    "region": "Kagera",
+    "district": "Misenyi",
+    "tiraSalesPointCode": "SP159",
+    "latitude": -1.5825315,
+    "longitude": 31.4798031,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Misungwi",
+    "branchCode": 313,
+    "region": "Mwanza",
+    "district": "Misungwi",
+    "tiraSalesPointCode": "SP160",
+    "latitude": -2.8429665,
+    "longitude": 33.0866061,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Mitundu",
+    "branchCode": 532,
+    "region": "Singida",
+    "district": "Manyoni - Itigi",
+    "tiraSalesPointCode": "SP161",
+    "latitude": -6.0121754,
+    "longitude": 34.0580357,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Mkalama",
+    "branchCode": 523,
+    "region": "Singida",
+    "district": "Mkalama",
+    "tiraSalesPointCode": "SP162",
+    "latitude": -4.1129,
+    "longitude": 34.6450691,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Mkata",
+    "branchCode": 436,
+    "region": "Tanga",
+    "district": "Handeni ",
+    "tiraSalesPointCode": "SP163",
+    "latitude": -5.7870408,
+    "longitude": 38.2916519,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Mkinga",
+    "branchCode": 437,
+    "region": "Tanga",
+    "district": "Mkinga",
+    "tiraSalesPointCode": "SP164",
+    "latitude": -4.7322779,
+    "longitude": 39.2029235,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Mkuranga",
+    "branchCode": 228,
+    "region": "Pwani",
+    "district": "Mkuranga",
+    "tiraSalesPointCode": "SP165",
+    "latitude": -7.1199031,
+    "longitude": 39.2115013,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Mkwajuni",
+    "branchCode": 631,
+    "region": "Songwe",
+    "district": "Songwe",
+    "tiraSalesPointCode": "SP166",
+    "latitude": -8.4389602,
+    "longitude": 33.0124782,
+    "zoneCode": 600
+  },
+  {
+    "branchName": "Mkwawa",
+    "branchCode": 605,
+    "region": "Iringa",
+    "district": "Iringa",
+    "tiraSalesPointCode": "SP167",
+    "latitude": -7.760525,
+    "longitude": 35.6811587,
+    "zoneCode": 600
+  },
+  {
+    "branchName": "Mlandizi",
+    "branchCode": 801,
+    "region": "Pwani",
+    "district": "Kibaha",
+    "tiraSalesPointCode": "SP168",
+    "latitude": -6.7169041,
+    "longitude": 38.7388981,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Mlele",
+    "branchCode": 627,
+    "region": "Katavi",
+    "district": "Mlele",
+    "tiraSalesPointCode": "SP169",
+    "latitude": -6.7215962,
+    "longitude": 32.0587794,
+    "zoneCode": 900
+  },
+  {
+    "branchName": "Mlimani City",
+    "branchCode": 225,
+    "region": "Dar es Salaam",
+    "district": "Kinondoni",
+    "tiraSalesPointCode": "SP170",
+    "latitude": -6.7717892,
+    "longitude": 39.2216139,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Mlimba",
+    "branchCode": 244,
+    "region": "Morogoro",
+    "district": "Kilombero/Mlimba",
+    "tiraSalesPointCode": "SP171",
+    "latitude": -8.7824178,
+    "longitude": 35.8019052,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Mlowo",
+    "branchCode": 626,
+    "region": "Songwe",
+    "district": "Mbozi",
+    "tiraSalesPointCode": "SP172",
+    "latitude": -9.0140224,
+    "longitude": 33.0020615,
+    "zoneCode": 600
+  },
+  {
+    "branchName": "Mombo",
+    "branchCode": 418,
+    "region": "Tanga",
+    "district": "Korogwe",
+    "tiraSalesPointCode": "SP173",
+    "latitude": -4.8888042,
+    "longitude": 38.2898369,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Monduli",
+    "branchCode": 413,
+    "region": "Arusha",
+    "district": "Monduli",
+    "tiraSalesPointCode": "SP174",
+    "latitude": -3.3019432,
+    "longitude": 36.4437355,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Morogoro Business Centre",
+    "branchCode": 249,
+    "region": "Morogoro",
+    "district": "Morogoro MC",
+    "tiraSalesPointCode": "SP175",
+    "latitude": -7.0842931,
+    "longitude": 37.4232686,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Morogoro Road",
+    "branchCode": 206,
+    "region": "Dar es Salaam",
+    "district": "Ilala",
+    "tiraSalesPointCode": "SP176",
+    "latitude": -6.8199167,
+    "longitude": 39.2871597,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Mount Ulugulu",
+    "branchCode": 232,
+    "region": "Morogoro",
+    "district": "Morogoro MC",
+    "tiraSalesPointCode": "SP178",
+    "latitude": -7.0842931,
+    "longitude": 37.4232686,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Mpanda",
+    "branchCode": 619,
+    "region": "Katavi",
+    "district": "Mpanda TC",
+    "tiraSalesPointCode": "SP179",
+    "latitude": -6.3429524,
+    "longitude": 31.0729871,
+    "zoneCode": 900
+  },
+  {
+    "branchName": "Mpwapwa",
+    "branchCode": 504,
+    "region": "Dodoma",
+    "district": "Mpwapwa",
+    "tiraSalesPointCode": "SP180",
+    "latitude": -6.3484065,
+    "longitude": 36.486661,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Msamvu",
+    "branchCode": 246,
+    "region": "Morogoro",
+    "district": "Morogoro MC",
+    "tiraSalesPointCode": "SP181",
+    "latitude": -6.8022091,
+    "longitude": 37.6631324,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Msasani",
+    "branchCode": 226,
+    "region": "Dar es Salaam",
+    "district": "Kinondoni",
+    "tiraSalesPointCode": "SP182",
+    "latitude": -6.7830716,
+    "longitude": 39.2765037,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Mto wa Mbu",
+    "branchCode": 438,
+    "region": "Arusha",
+    "district": "Monduli",
+    "tiraSalesPointCode": "SP183",
+    "latitude": -3.3767101,
+    "longitude": 35.8558004,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Mtukula",
+    "branchCode": 351,
+    "region": "Kagera",
+    "district": "Misenyi",
+    "tiraSalesPointCode": "SP184",
+    "latitude": -1.2821912,
+    "longitude": 31.7949196,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Mtwara",
+    "branchCode": 706,
+    "region": "Mtwara",
+    "district": "Mtwara MC",
+    "tiraSalesPointCode": "SP185",
+    "latitude": -10.2838146,
+    "longitude": 40.1789136,
+    "zoneCode": 700
+  },
+  {
+    "branchName": "Mtwara Business Centre",
+    "branchCode": 713,
+    "region": "Mtwara",
+    "district": "Mtwara MC",
+    "tiraSalesPointCode": "SP186",
+    "latitude": -10.6990264,
+    "longitude": 39.0217984,
+    "zoneCode": 700
+  },
+  {
+    "branchName": "Mugumu",
+    "branchCode": 302,
+    "region": "Mara",
+    "district": "Serengeti",
+    "tiraSalesPointCode": "SP187",
+    "latitude": -1.83975,
+    "longitude": 34.6741255,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Muheza",
+    "branchCode": 419,
+    "region": "Tanga",
+    "district": "Muheza",
+    "tiraSalesPointCode": "SP188",
+    "latitude": -5.175611,
+    "longitude": 38.7899105,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Muhimbili",
+    "branchCode": 209,
+    "region": "Dar es Salaam",
+    "district": "Ilala",
+    "tiraSalesPointCode": "SP189",
+    "latitude": -6.803337,
+    "longitude": 39.2723174,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Muleba",
+    "branchCode": 320,
+    "region": "Kagera",
+    "district": "Muleba",
+    "tiraSalesPointCode": "SP190",
+    "latitude": -1.8416894,
+    "longitude": 31.6549612,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Musoma",
+    "branchCode": 303,
+    "region": "Mara",
+    "district": "Musoma MC",
+    "tiraSalesPointCode": "SP191",
+    "latitude": -1.7569457,
+    "longitude": 33.7045652,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Mwadui",
+    "branchCode": 352,
+    "region": "Shinyanga",
+    "district": "Kishapu",
+    "tiraSalesPointCode": null,
+    "latitude": -3.5,
+    "longitude": 33.6170006,
+    "zoneCode": 900
+  },
+  {
+    "branchName": "Mwanakwerekwe",
+    "branchCode": 234,
+    "region": "Mjini Magharibi",
+    "district": "Magharibi",
+    "tiraSalesPointCode": "SP193",
+    "latitude": -6.1784336,
+    "longitude": 39.2223175,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Mwanga",
+    "branchCode": 402,
+    "region": "Kilimanjaro",
+    "district": "Mwanga",
+    "tiraSalesPointCode": "SP194",
+    "latitude": -3.661164,
+    "longitude": 37.5781694,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Mwanhuzi",
+    "branchCode": 309,
+    "region": "Shinyanga",
+    "district": "Meatu",
+    "tiraSalesPointCode": "SP195",
+    "latitude": -3.7622225,
+    "longitude": 33.2320361,
+    "zoneCode": 900
+  },
+  {
+    "branchName": "Mwanjelwa",
+    "branchCode": 613,
+    "region": "Mbeya",
+    "district": "Mbeya CC",
+    "tiraSalesPointCode": "SP196",
+    "latitude": -9.4826282,
+    "longitude": 33.8733548,
+    "zoneCode": 600
+  },
+  {
+    "branchName": "Mwanza Business Centre",
+    "branchCode": 323,
+    "region": "Mwanza",
+    "district": "Nyamagana",
+    "tiraSalesPointCode": "SP197",
+    "latitude": -2.5780702,
+    "longitude": 32.9538272,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Mwenge",
+    "branchCode": 222,
+    "region": "Dar es Salaam",
+    "district": "Kinondoni",
+    "tiraSalesPointCode": "SP198",
+    "latitude": -6.7692936,
+    "longitude": 39.2331968,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Mzumbe",
+    "branchCode": 534,
+    "region": "Morogoro",
+    "district": "Mvomero",
+    "tiraSalesPointCode": null,
+    "latitude": -6.9241449,
+    "longitude": 37.5665685,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Nachingwea",
+    "branchCode": 704,
+    "region": "Lindi",
+    "district": "Nachingwea",
+    "tiraSalesPointCode": "SP199",
+    "latitude": -10.368412,
+    "longitude": 38.7611482,
+    "zoneCode": 700
+  },
+  {
+    "branchName": "Namanga",
+    "branchCode": 425,
+    "region": "Arusha",
+    "district": "Longido",
+    "tiraSalesPointCode": "SP200",
+    "latitude": -2.5438916,
+    "longitude": 36.7663905,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Namtumbo",
+    "branchCode": 624,
+    "region": "Ruvuma",
+    "district": "Namtumbo",
+    "tiraSalesPointCode": "SP201",
+    "latitude": -10.4635624,
+    "longitude": 36.1383772,
+    "zoneCode": 700
+  },
+  {
+    "branchName": "Nansio",
+    "branchCode": 314,
+    "region": "Mwanza",
+    "district": "Ukerewe",
+    "tiraSalesPointCode": "SP202",
+    "latitude": -2.108396,
+    "longitude": 33.086706,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Nanyumbu",
+    "branchCode": 712,
+    "region": "Mtwara",
+    "district": "Nanyumbu",
+    "tiraSalesPointCode": "SP203",
+    "latitude": -11.1451384,
+    "longitude": 38.4927154,
+    "zoneCode": 700
+  },
+  {
+    "branchName": "Ndanda",
+    "branchCode": 707,
+    "region": "Lindi",
+    "district": "Masasi DC",
+    "tiraSalesPointCode": "SP204",
+    "latitude": -9.3985098,
+    "longitude": 37.8997467,
+    "zoneCode": 700
+  },
+  {
+    "branchName": "Nelson Mandela",
+    "branchCode": 403,
+    "region": "Kilimanjaro",
+    "district": "Moshi MC",
+    "tiraSalesPointCode": "SP205",
+    "latitude": -3.0786534,
+    "longitude": 37.4198556,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Newala",
+    "branchCode": 708,
+    "region": "Mtwara",
+    "district": "Newala",
+    "tiraSalesPointCode": "SP207",
+    "latitude": -10.9476123,
+    "longitude": 39.2716886,
+    "zoneCode": 700
+  },
+  {
+    "branchName": "Ngamiani",
+    "branchCode": 442,
+    "region": "Tanga",
+    "district": "Tanga",
+    "tiraSalesPointCode": "SP597",
+    "latitude": -5.077735,
+    "longitude": 39.09675,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Ngara",
+    "branchCode": 321,
+    "region": "Kagera",
+    "district": "Ngara",
+    "tiraSalesPointCode": "SP208",
+    "latitude": -2.5417413,
+    "longitude": 30.7027319,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Ngaramtoni",
+    "branchCode": 439,
+    "region": "Arusha",
+    "district": "Meru",
+    "tiraSalesPointCode": "SP209",
+    "latitude": -3.3108707,
+    "longitude": 36.6396955,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Ngarenaro",
+    "branchCode": 421,
+    "region": "Arusha",
+    "district": "Arusha ",
+    "tiraSalesPointCode": "SP210",
+    "latitude": -3.3543218,
+    "longitude": 36.6736868,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Ngudu",
+    "branchCode": 315,
+    "region": "Mwanza",
+    "district": "Kwimba",
+    "tiraSalesPointCode": "SP211",
+    "latitude": -2.9634631,
+    "longitude": 33.3424743,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Njombe",
+    "branchCode": 606,
+    "region": "Njombe",
+    "district": "Njombe TC",
+    "tiraSalesPointCode": "SP212",
+    "latitude": -9.3380477,
+    "longitude": 34.7694862,
+    "zoneCode": 600
+  },
+  {
+    "branchName": "Nkasi",
+    "branchCode": 620,
+    "region": "Rukwa",
+    "district": "Nkasi",
+    "tiraSalesPointCode": "SP213",
+    "latitude": -7.5186537,
+    "longitude": 31.0438783,
+    "zoneCode": 600
+  },
+  {
+    "branchName": "Nkinga",
+    "branchCode": 524,
+    "region": "Tabora",
+    "district": "Igunga",
+    "tiraSalesPointCode": "SP214",
+    "latitude": -4.4218443,
+    "longitude": 33.4387047,
+    "zoneCode": 900
+  },
+  {
+    "branchName": "Nkwenda",
+    "branchCode": 333,
+    "region": "Kagera",
+    "district": "Kyerwa",
+    "tiraSalesPointCode": "SP215",
+    "latitude": -1.4875236,
+    "longitude": 30.8889474,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Nyamongo",
+    "branchCode": 330,
+    "region": "Mara",
+    "district": "Tarime",
+    "tiraSalesPointCode": "SP217",
+    "latitude": -1.4861578,
+    "longitude": 34.5523919,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Nyamwaga",
+    "branchCode": 360,
+    "region": "Mara",
+    "district": "Tarime DC",
+    "tiraSalesPointCode": null,
+    "latitude": -2.1484591,
+    "longitude": 34.8960679,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Nyanghwale",
+    "branchCode": 339,
+    "region": "Geita",
+    "district": "Nyang'hwale",
+    "tiraSalesPointCode": "SP218",
+    "latitude": -3.0429786,
+    "longitude": 32.5925118,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Nyasa",
+    "branchCode": 636,
+    "region": "Ruvuma",
+    "district": "Nyasa",
+    "tiraSalesPointCode": "SP219",
+    "latitude": -11.2882062,
+    "longitude": 34.8009471,
+    "zoneCode": 700
+  },
+  {
+    "branchName": "Nzega",
+    "branchCode": 511,
+    "region": "Tabora",
+    "district": "Nzega",
+    "tiraSalesPointCode": "SP220",
+    "latitude": -4.096157,
+    "longitude": 33.1486463,
+    "zoneCode": 900
+  },
+  {
+    "branchName": "NMB Ohio",
+    "branchCode": 241,
+    "region": "Dar es Salaam",
+    "district": "Ilala",
+    "tiraSalesPointCode": "SP216",
+    "latitude": -6.8661823,
+    "longitude": 39.2002481,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Oyster Plaza Premier",
+    "branchCode": 239,
+    "region": "Dar es Salaam",
+    "district": "Kinondoni",
+    "tiraSalesPointCode": "SP222",
+    "latitude": -6.7848306,
+    "longitude": 39.2773347,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Paje",
+    "branchCode": 254,
+    "region": "Kusini Unguja",
+    "district": "Kusini",
+    "tiraSalesPointCode": "SP335",
+    "latitude": -6.266745,
+    "longitude": 39.534072,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Pamba Road",
+    "branchCode": 337,
+    "region": "Mwanza",
+    "district": "Nyamagana",
+    "tiraSalesPointCode": null,
+    "latitude": -2.5235468,
+    "longitude": 32.9026699,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Pangani",
+    "branchCode": 420,
+    "region": "Tanga",
+    "district": "Pangani",
+    "tiraSalesPointCode": "SP224",
+    "latitude": -5.424377,
+    "longitude": 38.9771304,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Rocky City",
+    "branchCode": 334,
+    "region": "Mwanza",
+    "district": "Ilemela",
+    "tiraSalesPointCode": "SP225",
+    "latitude": -2.4970165,
+    "longitude": 32.903286,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Rombo",
+    "branchCode": 404,
+    "region": "Kilimanjaro",
+    "district": "Rombo",
+    "tiraSalesPointCode": "SP226",
+    "latitude": -3.1578985,
+    "longitude": 37.6035661,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Rorya",
+    "branchCode": 328,
+    "region": "Mara",
+    "district": "Rorya",
+    "tiraSalesPointCode": "SP227",
+    "latitude": -1.2710704,
+    "longitude": 34.1630865,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Rorya DC",
+    "branchCode": 354,
+    "region": "Mara",
+    "district": "Rorya",
+    "tiraSalesPointCode": "SP228",
+    "latitude": -1.2710704,
+    "longitude": 34.1630865,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Ruaha",
+    "branchCode": 635,
+    "region": "Iringa",
+    "district": "Iringa town",
+    "tiraSalesPointCode": "SP229",
+    "latitude": -8.344931,
+    "longitude": 35.2299107,
+    "zoneCode": 600
+  },
+  {
+    "branchName": "Ruangwa",
+    "branchCode": 711,
+    "region": "Lindi",
+    "district": "Ruangwa",
+    "tiraSalesPointCode": "SP230",
+    "latitude": -10.0520179,
+    "longitude": 38.9392442,
+    "zoneCode": 700
+  },
+  {
+    "branchName": "Rulenge",
+    "branchCode": 362,
+    "region": "Kagera",
+    "district": "Ngara",
+    "tiraSalesPointCode": null,
+    "latitude": -2.7188717,
+    "longitude": 30.6323283,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Rusumo",
+    "branchCode": 355,
+    "region": "Kagera",
+    "district": "Ngara",
+    "tiraSalesPointCode": "SP231",
+    "latitude": -2.4488757,
+    "longitude": 30.8041796,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Same",
+    "branchCode": 405,
+    "region": "Kilimanjaro",
+    "district": "Same",
+    "tiraSalesPointCode": "SP232",
+    "latitude": -4.0681581,
+    "longitude": 37.743808,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Sengerema",
+    "branchCode": 316,
+    "region": "Mwanza",
+    "district": "Sengerema",
+    "tiraSalesPointCode": "SP233",
+    "latitude": -2.6502964,
+    "longitude": 32.6433865,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Shelui",
+    "branchCode": 535,
+    "region": "Singida",
+    "district": "Iramba ",
+    "tiraSalesPointCode": null,
+    "latitude": -4.3595957,
+    "longitude": 34.1993994,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Siha",
+    "branchCode": 431,
+    "region": "Kilimanjaro",
+    "district": "Siha",
+    "tiraSalesPointCode": "SP234",
+    "latitude": -3.2347423,
+    "longitude": 37.1037015,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Sikonge",
+    "branchCode": 512,
+    "region": "Tabora",
+    "district": "Sikonge ",
+    "tiraSalesPointCode": "SP235",
+    "latitude": -5.62516,
+    "longitude": 32.7542106,
+    "zoneCode": 900
+  },
+  {
+    "branchName": "Simanjiro",
+    "branchCode": 424,
+    "region": "Manyara",
+    "district": "Simanjiro",
+    "tiraSalesPointCode": "SP236",
+    "latitude": -3.9750998,
+    "longitude": 36.4388336,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Singida",
+    "branchCode": 508,
+    "region": "Singida",
+    "district": "Singida MC",
+    "tiraSalesPointCode": "SP237",
+    "latitude": -4.8195746,
+    "longitude": 34.7498283,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Sinza",
+    "branchCode": 247,
+    "region": "Dar es Salaam",
+    "district": "Kinondoni",
+    "tiraSalesPointCode": "SP238",
+    "latitude": -6.7792174,
+    "longitude": 39.2364738,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Sirari",
+    "branchCode": 356,
+    "region": "Mara",
+    "district": "Tarime",
+    "tiraSalesPointCode": "SP239",
+    "latitude": -1.248534,
+    "longitude": 34.4585779,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Songea",
+    "branchCode": 618,
+    "region": "Ruvuma",
+    "district": "Songea MC",
+    "tiraSalesPointCode": "SP240",
+    "latitude": -10.6787282,
+    "longitude": 35.6483576,
+    "zoneCode": 700
+  },
+  {
+    "branchName": "SUA",
+    "branchCode": 253,
+    "region": "Morogoro",
+    "district": "Morogoro MC",
+    "tiraSalesPointCode": "SP241",
+    "latitude": -6.8530603,
+    "longitude": 37.65695,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Sumbawanga",
+    "branchCode": 621,
+    "region": "Rukwa",
+    "district": "Sumbawanga",
+    "tiraSalesPointCode": "SP242",
+    "latitude": -7.9484409,
+    "longitude": 31.6110755,
+    "zoneCode": 600
+  },
+  {
+    "branchName": "Tandahimba",
+    "branchCode": 710,
+    "region": "Mtwara",
+    "district": "Tandahimba",
+    "tiraSalesPointCode": "SP243",
+    "latitude": -10.7639838,
+    "longitude": 39.6303998,
+    "zoneCode": 700
+  },
+  {
+    "branchName": "Tandika",
+    "branchCode": 242,
+    "region": "Dar es Salaam",
+    "district": "Temeke",
+    "tiraSalesPointCode": "SP244",
+    "latitude": -6.8687609,
+    "longitude": 39.2621456,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Tarakea",
+    "branchCode": 406,
+    "region": "Kilimanjaro",
+    "district": "Rombo",
+    "tiraSalesPointCode": "SP245",
+    "latitude": -3.0019726,
+    "longitude": 37.5651663,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Tarime",
+    "branchCode": 304,
+    "region": "Mara",
+    "district": "Tarime",
+    "tiraSalesPointCode": "SP246",
+    "latitude": -1.3929129,
+    "longitude": 34.6336229,
+    "zoneCode": 300
+  },
+  {
+    "branchName": "Tegeta",
+    "branchCode": 235,
+    "region": "Dar es Salaam",
+    "district": "Kinondoni",
+    "tiraSalesPointCode": "SP247",
+    "latitude": -6.6575115,
+    "longitude": 39.1804572,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Temeke",
+    "branchCode": 207,
+    "region": "Dar es Salaam",
+    "district": "Temeke",
+    "tiraSalesPointCode": "SP248",
+    "latitude": -6.8509725,
+    "longitude": 39.256723,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Bandari",
+    "branchCode": 248,
+    "region": "Dar es Salaam",
+    "district": "Temeke",
+    "tiraSalesPointCode": "SP044",
+    "latitude": -6.8511618,
+    "longitude": 39.2573106,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Tukuyu",
+    "branchCode": 614,
+    "region": "Mbeya",
+    "district": "Rungwe",
+    "tiraSalesPointCode": "SP249",
+    "latitude": -9.2558985,
+    "longitude": 33.6458601,
+    "zoneCode": 600
+  },
+  {
+    "branchName": "Tunduma",
+    "branchCode": 615,
+    "region": "Songwe",
+    "district": "Tunduma  ",
+    "tiraSalesPointCode": "SP250",
+    "latitude": -9.3101642,
+    "longitude": 32.767525,
+    "zoneCode": 600
+  },
+  {
+    "branchName": "Tunduru",
+    "branchCode": 709,
+    "region": "Ruvuma",
+    "district": "Tunduru",
+    "tiraSalesPointCode": "SP251",
+    "latitude": -11.0422376,
+    "longitude": 37.3350655,
+    "zoneCode": 700
+  },
+  {
+    "branchName": "Turiani",
+    "branchCode": 220,
+    "region": "Morogoro",
+    "district": "Mvomero",
+    "tiraSalesPointCode": "SP252",
+    "latitude": -6.1370102,
+    "longitude": 37.616365,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Ubungo",
+    "branchCode": 237,
+    "region": "Dar es Salaam",
+    "district": "Kinondoni",
+    "tiraSalesPointCode": "SP253",
+    "latitude": -6.6060843,
+    "longitude": 39.1382404,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "UDOM",
+    "branchCode": 520,
+    "region": "Dodoma",
+    "district": "Dodoma",
+    "tiraSalesPointCode": "SP254",
+    "latitude": -6.2183681,
+    "longitude": 35.7953838,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "University",
+    "branchCode": 208,
+    "region": "Dar es Salaam",
+    "district": "Kinondoni",
+    "tiraSalesPointCode": "SP255",
+    "latitude": -6.7828404,
+    "longitude": 39.2656665,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Urambo",
+    "branchCode": 513,
+    "region": "Tabora",
+    "district": "Urambo",
+    "tiraSalesPointCode": "SP256",
+    "latitude": -5.0715265,
+    "longitude": 32.0704195,
+    "zoneCode": 900
+  },
+  {
+    "branchName": "Usa River",
+    "branchCode": 432,
+    "region": "Arusha",
+    "district": "Meru",
+    "tiraSalesPointCode": "SP257",
+    "latitude": -3.3714009,
+    "longitude": 36.8582197,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Ushetu",
+    "branchCode": 363,
+    "region": "Shinyanga",
+    "district": "Ushetu",
+    "tiraSalesPointCode": null,
+    "latitude": -4.1666667,
+    "longitude": 32.2666667,
+    "zoneCode": 900
+  },
+  {
+    "branchName": "Usongwe",
+    "branchCode": 625,
+    "region": "Mbeya",
+    "district": "Mbeya DC",
+    "tiraSalesPointCode": "SP258",
+    "latitude": -8.9403781,
+    "longitude": 33.3429934,
+    "zoneCode": 600
+  },
+  {
+    "branchName": "Uvinza",
+    "branchCode": 526,
+    "region": "Kigoma",
+    "district": "Uvinza",
+    "tiraSalesPointCode": "SP259",
+    "latitude": -5.1027081,
+    "longitude": 30.3878909,
+    "zoneCode": 900
+  },
+  {
+    "branchName": "Uyole",
+    "branchCode": 629,
+    "region": "Mbeya",
+    "district": "Mbeya DC",
+    "tiraSalesPointCode": "SP260",
+    "latitude": -8.9171883,
+    "longitude": 33.5279497,
+    "zoneCode": 600
+  },
+  {
+    "branchName": "Wami",
+    "branchCode": 221,
+    "region": "Morogoro",
+    "district": "Morogoro MC",
+    "tiraSalesPointCode": "SP261",
+    "latitude": -6.4707971,
+    "longitude": 37.5517103,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Wangingombe",
+    "branchCode": 632,
+    "region": "Njombe",
+    "district": "Wanging'ombe",
+    "tiraSalesPointCode": "SP262",
+    "latitude": -8.8529867,
+    "longitude": 34.6331897,
+    "zoneCode": 600
+  },
+  {
+    "branchName": "Zanzibar",
+    "branchCode": 229,
+    "region": "Mjini Magharibi",
+    "district": "Mjini",
+    "tiraSalesPointCode": "SP263",
+    "latitude": -6.1664908,
+    "longitude": 39.2074312,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Kigonsera",
+    "branchCode": 641,
+    "region": "Ruvuma",
+    "district": "Mbinga",
+    "tiraSalesPointCode": "SP920",
+    "latitude": -10.7985862,
+    "longitude": 35.0766783,
+    "zoneCode": 700
+  },
+  {
+    "branchName": "NMB Head Office",
+    "branchCode": 101,
+    "region": "Dar es Salaam",
+    "district": "Ilala",
+    "tiraSalesPointCode": null,
+    "latitude": -6.810394,
+    "longitude": 39.2869826,
+    "zoneCode": null
+  },
+  {
+    "branchName": "Dar Village",
+    "branchCode": 259,
+    "region": "Dar es Salaam",
+    "district": "Kinondoni",
+    "tiraSalesPointCode": "SP923",
+    "latitude": -6.7715329,
+    "longitude": 39.2434579,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Goba",
+    "branchCode": 260,
+    "region": "Dar es Salaam",
+    "district": "Kinondoni",
+    "tiraSalesPointCode": null,
+    "latitude": -6.8499,
+    "longitude": 39.2453,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Mvuha",
+    "branchCode": 261,
+    "region": "Morogoro",
+    "district": "Morogoro DC",
+    "tiraSalesPointCode": null,
+    "latitude": -7.194146,
+    "longitude": 37.8536201,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Gezaulole",
+    "branchCode": 262,
+    "region": "Dar es Salaam",
+    "district": "Kigamboni",
+    "tiraSalesPointCode": null,
+    "latitude": -6.8669606,
+    "longitude": 39.3953399,
+    "zoneCode": 200
+  },
+  {
+    "branchName": "Mikumi",
+    "branchCode": 263,
+    "region": "Morogoro",
+    "district": "Kilombero",
+    "tiraSalesPointCode": null,
+    "latitude": -7.40722,
+    "longitude": 36.97222,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Mvomero DC",
+    "branchCode": 264,
+    "region": "Morogoro",
+    "district": "Mvomero",
+    "tiraSalesPointCode": null,
+    "latitude": -6.3042153,
+    "longitude": 37.4477829,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Runzewe",
+    "branchCode": 341,
+    "region": "Geita",
+    "district": "Bukombe",
+    "tiraSalesPointCode": null,
+    "latitude": -3.3913942,
+    "longitude": 31.6329132,
+    "zoneCode": 900
+  },
+  {
+    "branchName": "Mkwakwani",
+    "branchCode": 423,
+    "region": "Tanga",
+    "district": "Tanga",
+    "tiraSalesPointCode": null,
+    "latitude": -5.07362,
+    "longitude": 39.101326,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Kisongo",
+    "branchCode": 444,
+    "region": "Arusha",
+    "district": "Arusha",
+    "tiraSalesPointCode": null,
+    "latitude": -3.20139,
+    "longitude": 36.41528,
+    "zoneCode": 400
+  },
+  {
+    "branchName": "Mtumba",
+    "branchCode": 536,
+    "region": "Dodoma",
+    "district": "Dodoma MC",
+    "tiraSalesPointCode": null,
+    "latitude": -6.1458177,
+    "longitude": 35.9423198,
+    "zoneCode": 500
+  },
+  {
+    "branchName": "Mount Loleza",
+    "branchCode": 622,
+    "region": "Mbeya",
+    "district": "Mbeya",
+    "tiraSalesPointCode": null,
+    "latitude": -8.906508,
+    "longitude": 33.468672,
+    "zoneCode": 600
+  },
+  {
+    "branchName": "Mtama",
+    "branchCode": 714,
+    "region": "Lindi",
+    "district": "Mtama",
+    "tiraSalesPointCode": null,
+    "latitude": -10.30195,
+    "longitude": 39.36816,
+    "zoneCode": 700
+  }
+]

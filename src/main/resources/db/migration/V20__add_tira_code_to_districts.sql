@@ -1,0 +1,2 @@
+ALTER TABLE districts
+    ADD COLUMN IF NOT EXISTS tira_code VARCHAR(255);
