@@ -212,12 +212,6 @@ Startup seeders load insurer accounts from `src/main/resources/data/insurers.jso
 
 ## Database Migrations
 
-Flyway migrations live in `src/main/resources/db/migration` and run against the schema configured by `DATABASE_SCHEMA`, which defaults to `customersdb`. Release migrations preserve legacy group account values by moving them into `customer_accounts`, derive `has_complete_kyc` from existing customer status before enforcing a default, and keep an audit table for any group names normalized before the unique-name constraint is applied. Migration `V16__optimize_incomplete_customer_list.sql` remains the production-applied partial-index migration; its version and checksum must not be reused. `V17__customer_deceased_status.sql` adds deceased-customer tracking and zone data, and `V18__blacklist_request_revision.sql` adds the dependent blacklist revision structures.
+Flyway migrations live in `src/main/resources/db/migration` and run against the schema configured by `DATABASE_SCHEMA`, which defaults to `customersdb`. Release migrations preserve legacy group account values by moving them into `customer_accounts`, derive `has_complete_kyc` from existing customer status before enforcing a default, and keep an audit table for any group names normalized before the unique-name constraint is applied. Migration `V16__optimize_incomplete_customer_list.sql` remains the production-applied partial-index migration; its version and checksum must not be reused. `V17__customer_deceased_status.sql` adds deceased-customer tracking and zone data, and `V18__blacklist_request_revision.sql` adds the dependent blacklist revision structure
 
-## License
 
-This project is licensed under the MIT License. See the LICENSE file for details.
-
-## Contact
-
-For inquiries or support, contact [support@nmb.com](mailto:support@nmb.com).
